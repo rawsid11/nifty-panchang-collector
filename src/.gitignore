@@ -1,0 +1,9 @@
+.env
+*.csv
+*.log
+collection_progress.json
+collection_progress.json.tmp
+__pycache__/
+venv/
+*.pyc
+.DS_Store
